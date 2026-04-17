@@ -32,7 +32,7 @@ app.post("/ask", async (req, res) => {
     fs.writeFileSync("audio.mp3", buffer);
 
     res.json({
-      audio: "https://YOUR-APP.onrender.com/audio.mp3"
+      audio: "https://ai-voice-w5f1.onrender.com/audio.mp3"
     });
 
   } catch (err) {
